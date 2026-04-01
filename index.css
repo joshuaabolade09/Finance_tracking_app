@@ -1,0 +1,38 @@
+@import "https://unpkg.com/leaflet@1.7.1/dist/leaflet.css";
+@import "https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap";
+
+
+/* =================================
+   TAILWIND
+================================= */
+
+@import 'tailwindcss';
+
+
+/* =================================
+   GLOBAL VARIABLES
+================================= */
+
+:root {
+  --color-brand--1: #ffb545;
+  --color-brand--2: #00c46a;
+
+  --color-dark--0: #242a2e;
+  --color-dark--1: #2d3439;
+  --color-dark--2: #42484d;
+
+  --color-light--1: #aaa;
+  --color-light--2: #ececec;
+  --color-light--3: #d6dee0;
+}
+
+
+/* =================================
+   BASE RESET
+================================= */
+
+
+
+html {
+  font-size: 80%;
+}
